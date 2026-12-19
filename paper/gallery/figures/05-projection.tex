@@ -1,0 +1,21 @@
+% Gallery / Clipping to the archive range
+% Editable vector drawing. The paper preamble sets the font and the line styles.
+\begin{tikzpicture}[plate]
+\path[use as bounding box] (0,0) rectangle (226,94);
+\foreach \y in {64,20}{
+\draw[rail] (7,\y)--(219,\y);
+\draw[B,line width=2pt] (87,\y)--(172,\y);
+\foreach \x in {87,172}\draw[rail] (\x,\y-4)--(\x,\y+4);}
+\fill[R] (15,64) circle(2.7pt);
+\fill[G] (51,64) circle(2.7pt);
+\node at (15,77) {Old};
+\node at (51,77) {New};
+\node at (130,78) {Archive range};
+\draw[link] (15,58)--(15,49)--(87,49)--(87,58);
+\draw[rail] (51,58)--(51,49);
+\fill[R] (15,20) circle(2.7pt);
+\fill[G] (138,20) circle(2.7pt);
+\draw[link] (15,26)--(15,35)--(87,35)--(87,26);
+\draw[rail] (87,13)--(87,7)--(138,7)--(138,13);
+\node[anchor=west] at (144,7) {Gap cost};
+\end{tikzpicture}%

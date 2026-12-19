@@ -1,0 +1,23 @@
+% Gallery / How a wire budget changes the assignment
+% Editable vector drawing. The paper preamble sets the font and the line styles.
+\begin{tikzpicture}[plate]
+\foreach \u/\head/\ans in {0/Two connections/Total saving 8,158/Trim to one/Total saving 4,316/Refit for one/Total saving 6}{
+ \begin{scope}[shift={(\u,0)}]
+ \node at (67,111) {\head};
+ \node at (65,90) {Out 1};
+ \node at (103,90) {Out 2};
+ \node at (19,68) {In 1};
+ \node at (19,40) {In 2};
+ \draw[rail] (46,26) rectangle (122,82) (84,26)--(84,82) (46,54)--(122,54);
+ \node at (65,68) {6};
+ \node at (103,68) {4};
+ \node at (65,40) {4};
+ \node at (103,40) {0};
+ \node at (67,8) {\ans};
+ \end{scope}
+}
+\draw[B,line width=1.2pt] (87,57) rectangle (119,79) (49,29) rectangle (81,51);
+\draw[B,line width=1.2pt] (245,57) rectangle (277,79);
+\draw[R,line width=.95pt] (211,37)--(217,43) (211,43)--(217,37);
+\draw[G,line width=1.2pt] (365,57) rectangle (397,79);
+\end{tikzpicture}%

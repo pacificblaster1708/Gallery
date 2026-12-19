@@ -1,0 +1,21 @@
+% Gallery / What an observer can infer before a pulse arrives
+% Editable vector drawing. The paper preamble sets the font and the line styles.
+\begin{tikzpicture}[plate]
+\node[anchor=west] at (0,100) {Output time};
+\foreach \i/\s in {1/1,2/2,3/3,4/4,5/5,6/Silent}{
+ \node at ({128+27*\i},100){\s};
+ \draw[guide] ({128+27*\i},89)--({128+27*\i},9);}
+\foreach \y/\l in {78/Pulses only,48/Pulses and table,18/Router with trigger}{
+ \node[anchor=west] at (0,\y) {\l};
+ \draw[rail] (145,\y)--(300,\y);}
+\foreach \x in {209,236,263,290}
+ \fill[B] (\x,78) circle (2.6pt);
+\foreach \x in {236,290}
+ \fill[R] (\x,48) circle (2.6pt);
+\fill[G] (236,18) circle (2.6pt);
+
+\node[anchor=west] at (321,100) {What can happen next?};
+\node[anchor=west] at (321,78) {Any later time or silence};
+\node[anchor=west] at (321,48) {Only tick 4 or silence};
+\node[anchor=west] at (321,18) {Tick 4 is already scheduled};
+\end{tikzpicture}%

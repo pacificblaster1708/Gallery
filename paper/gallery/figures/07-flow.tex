@@ -1,0 +1,48 @@
+% Gallery / Fitting and using the routing table
+% Editable vector drawing. The paper preamble sets the font and the line styles.
+\begin{tikzpicture}[plate]
+\path[use as bounding box,draw=none] (0,0) rectangle (482,133);
+\node[anchor=west,text=black] at (3,125) {Fit once on reference scans};
+\node[anchor=west,text=black] at (3,48) {Each live query};
+\draw[guide] (2,62)--(480,62);
+\draw[black] (3,76) rectangle (77,106);
+\node[text=black] at (40,91) {Anchor\\scans};
+\path[fill=black,draw=none,line width=0.45pt] (92,91) circle[radius=1.35pt];
+\draw[black] (77,91)--(92,91);
+\draw[black] (109,94.5) rectangle (187,113.5);
+\node[text=black] at (148,104) {Old encoder};
+\draw[B,line width=1.3pt] (110,111.5)--(186,111.5);
+\draw[link] (92,91)--(92,104)--(109,104);
+\draw[link] (187,104)--(221,104)--(221,97)--(242,97);
+\draw[black] (109,68.5) rectangle (187,87.5);
+\node[text=black] at (148,78) {New encoder};
+\draw[G,line width=1.3pt] (110,85.5)--(186,85.5);
+\draw[link] (92,91)--(92,78)--(109,78);
+\draw[link] (187,78)--(221,78)--(221,85)--(242,85);
+\node[text=black] at (204,91) {Pairs};
+\draw[black] (242,75) rectangle (338,107);
+\node[text=black] at (290,91) {Fit assignment\\and delay tables};
+\draw[black] (399,75) rectangle (479,107);
+\node[text=black] at (439,91) {Stored\\old codes};
+\draw[B,line width=1.4pt] (400,105)--(478,105);
+\draw[link] (399,91)--(338,91);
+\node[text=black] at (368,102) {Ranges};
+\draw[black] (3,4.5) rectangle (77,33.5);
+\node[text=black] at (40,19) {New scan};
+\draw[black] (109,4.5) rectangle (187,33.5);
+\node[text=black] at (148,19) {New encoder};
+\draw[G,line width=1.3pt] (110,31.5)--(186,31.5);
+\draw[black] (242,4.5) rectangle (338,33.5);
+\node[text=black] at (290,19) {Route, delay\\or suppress};
+\draw[black] (399,4.5) rectangle (479,33.5);
+\node[text=black] at (439,19) {Search};
+\draw[link] (77,19)--(109,19);
+\draw[link] (187,19)--(242,19);
+\draw[link] (338,19)--(399,19);
+\draw[link] (290,75)--(290,33.5);
+\node[anchor=east,text=black] at (283,48) {Fixed tables};
+\draw[link] (439,75)--(439,33.5);
+\node[anchor=east,text=black] at (432,48) {Read only};
+\node[text=black] at (214,29) {Events};
+\node[text=black] at (368,29) {Key};
+\end{tikzpicture}%
