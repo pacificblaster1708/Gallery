@@ -1,8 +1,0 @@
-tier,jobs,classifier_fits,families
-pilot,3,6,3
-scout,12,24,12
-core,12,24,12
-primary,12,24,12
-main,84,120,36
-full,192,312,120
-confirm,192,312,120

@@ -21,3 +21,8 @@ __pycache__/
 .env
 .env.*
 .DS_Store
+/follow_cache/
+/follow_results/
+/next_work/
+/refit_work/
+/no_original_runs/
